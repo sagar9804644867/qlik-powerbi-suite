@@ -1,0 +1,84 @@
+# connections.yaml — Environment configuration for Qlik → Power BI Suite
+# Fill in your actual credentials before deploying
+
+environments:
+  dev:
+    qlik:
+      host: "https://your-qlik-server.com"
+      api_key: "${QLIK_API_KEY}"
+      app_id: "${QLIK_APP_ID}"
+      port: 4747
+
+    informatica:
+      base_url: "https://your-informatica-server.com/api/v2"
+      username: "${INFORMATICA_USER}"
+      password: "${INFORMATICA_PASS}"
+      domain: "YourDomain"
+      repository: "YourRepo"
+
+    hive:
+      host: "your-hive-host"
+      port: 10000
+      database: "default"
+      username: "${HIVE_USER}"
+      password: "${HIVE_PASS}"
+      auth: "CUSTOM"  # or NOSASL / KERBEROS
+
+    powerbi:
+      tenant_id: "${PBI_TENANT_ID}"
+      client_id: "${PBI_CLIENT_ID}"
+      client_secret: "${PBI_CLIENT_SECRET}"
+      workspace_id: "${PBI_WORKSPACE_ID}"
+      api_base: "https://api.powerbi.com/v1.0/myorg"
+
+  uat:
+    qlik:
+      host: "https://your-qlik-uat.com"
+      api_key: "${QLIK_UAT_API_KEY}"
+      app_id: "${QLIK_UAT_APP_ID}"
+      port: 4747
+    informatica:
+      base_url: "https://your-informatica-uat.com/api/v2"
+      username: "${INFORMATICA_UAT_USER}"
+      password: "${INFORMATICA_UAT_PASS}"
+      domain: "YourDomainUAT"
+      repository: "YourRepoUAT"
+    hive:
+      host: "your-hive-uat-host"
+      port: 10000
+      database: "uat_db"
+      username: "${HIVE_UAT_USER}"
+      password: "${HIVE_UAT_PASS}"
+      auth: "CUSTOM"
+    powerbi:
+      tenant_id: "${PBI_TENANT_ID}"
+      client_id: "${PBI_UAT_CLIENT_ID}"
+      client_secret: "${PBI_UAT_CLIENT_SECRET}"
+      workspace_id: "${PBI_UAT_WORKSPACE_ID}"
+      api_base: "https://api.powerbi.com/v1.0/myorg"
+
+  prod:
+    qlik:
+      host: "https://your-qlik-prod.com"
+      api_key: "${QLIK_PROD_API_KEY}"
+      app_id: "${QLIK_PROD_APP_ID}"
+      port: 4747
+    informatica:
+      base_url: "https://your-informatica-prod.com/api/v2"
+      username: "${INFORMATICA_PROD_USER}"
+      password: "${INFORMATICA_PROD_PASS}"
+      domain: "YourDomainProd"
+      repository: "YourRepoProd"
+    hive:
+      host: "your-hive-prod-host"
+      port: 10000
+      database: "prod_db"
+      username: "${HIVE_PROD_USER}"
+      password: "${HIVE_PROD_PASS}"
+      auth: "CUSTOM"
+    powerbi:
+      tenant_id: "${PBI_TENANT_ID}"
+      client_id: "${PBI_PROD_CLIENT_ID}"
+      client_secret: "${PBI_PROD_CLIENT_SECRET}"
+      workspace_id: "${PBI_PROD_WORKSPACE_ID}"
+      api_base: "https://api.powerbi.com/v1.0/myorg"
